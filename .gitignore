@@ -1,0 +1,16 @@
+# Por omision, ignora todas las carpetas y archivos
+*
+
+# Excepto el archivo .gitignore y .gitattributes
+!.gitignore
+!.gitattributes
+
+# incluir la carpeta js 
+!js/
+
+# Incluir las siguientes extensiones de archivo
+!*.md
+!*.html
+!*.css
+!*.js
+!.svg
