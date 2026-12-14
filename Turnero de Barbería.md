@@ -36,3 +36,6 @@ Aplicación web para gestionar las citas de una barbería, desarrollada en un ú
 
 * Código limpio, modular y completamente comentado en español.  
 * Formatos normalizados: importes con 2 decimales, fechas en dd/mm/aaaa y horas en sistema 24 h.
+
+# Datos de pruebas
+Agrega citas para evaluar la aplicación: Citas para todos los servicios y profesionales, para los dias de la semana y para los horarios de apertura. Tambien agrega datos de citas pasadas. 
