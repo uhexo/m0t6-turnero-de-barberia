@@ -39,3 +39,10 @@ Aplicación web para gestionar las citas de una barbería, desarrollada en un ú
 
 # Datos de pruebas
 Agrega citas para evaluar la aplicación: Citas para todos los servicios y profesionales, para los dias de la semana anteriores y posteriores a la fecha actual
+
+# Mejoras
+* Añade un gráfico de barras con los ingresos de los últimos 7 días y otro con las citas por profesional.
+* Añade una tarjeta de fidelidad: cada 10 cortes atendidos, el siguiente es gratis, con aviso en la ficha
+del cliente.
+* Agrega datos de prueba coherente para revisar las mejoras implementadas
+
